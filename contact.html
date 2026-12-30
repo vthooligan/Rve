@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Ridge & Valley Environmental LLC | NEK Vermont</title>
+  <meta name="description" content="Request a free quote or schedule an inspection for pest control and wildlife management in the Northeast Kingdom of Vermont.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <img src="images/logo.png" alt="Ridge & Valley Environmental LLC">
+      </a>
+      <button class="menu-toggle" aria-label="Menu" onclick="document.querySelector('nav ul').classList.toggle('open')">☰</button>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="index.html#pricing">Pricing</a></li>
+          <li><a href="pests/index.html">Pests</a></li>
+          <li><a href="wildlife/index.html">Wildlife</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="contact.html" class="cta-btn">Get Free Quote</a>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <h1>Contact Us</h1>
+    <p class="breadcrumb"><a href="index.html">Home</a> › Contact</p>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">Request a Free Quote or Inspection</h2>
+    <p class="section-subtitle">Tell us about your pest or wildlife issue and we’ll get back to you promptly. Serving the Northeast Kingdom of Vermont.</p>
+
+    <div style="text-align:center; margin-bottom: 2rem;">
+      <p style="font-size:1.15rem; margin-bottom:0.4rem;">Email us directly:</p>
+      <a href="mailto:info@ridgevalleyvt.com" style="font-size:1.4rem; font-weight:700; color:#1a5f2a; text-decoration:none;">info@ridgevalleyvt.com</a>
+    </div>
+
+    <div class="contact-form">
+      <!-- 
+        FORMSPREE SETUP (required for form to email you):
+        1. Go to https://formspree.io and create a free account
+        2. Create a new form → set notification email to info@ridgevalleyvt.com
+        3. Copy your form endpoint (looks like https://formspree.io/f/xxxxxxxx)
+        4. Replace YOUR_FORM_ID below with your actual ID
+      -->
+      <form id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <input type="hidden" name="_subject" value="New quote request – Ridge & Valley website">
+        <div class="form-group">
+          <label for="name">Name *</label>
+          <input type="text" id="name" name="name" required placeholder="Your full name">
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone *</label>
+          <input type="tel" id="phone" name="phone" required placeholder="(802) 555-0123">
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com">
+        </div>
+        <div class="form-group">
+          <label for="location">Town / Location</label>
+          <input type="text" id="location" name="location" placeholder="e.g. Newport, St. Johnsbury, Lyndonville">
+        </div>
+        <div class="form-group">
+          <label for="issue">What are you dealing with? *</label>
+          <select id="issue" name="issue" required>
+            <option value="">Select one...</option>
+            <option value="mice-rats">Mice / Rats</option>
+            <option value="squirrels">Squirrels</option>
+            <option value="raccoons">Raccoons</option>
+            <option value="bats">Bats</option>
+            <option value="skunks">Skunks</option>
+            <option value="woodchucks">Woodchucks / Groundhogs</option>
+            <option value="ants">Ants</option>
+            <option value="bed-bugs">Bed Bugs</option>
+            <option value="wasps">Wasps / Hornets</option>
+            <option value="seasonal">Seasonal Invaders</option>
+            <option value="spiders">Spiders</option>
+            <option value="exclusion">Exclusion / Prevention</option>
+            <option value="other">Other / Not sure</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Details</label>
+          <textarea id="message" name="message" placeholder="Describe what you've seen, where, how long, any previous treatments, etc."></textarea>
+        </div>
+        <button type="submit" class="cta-btn" style="width: 100%; padding: 0.9rem; font-size: 1.05rem;">Send Request</button>
+      </form>
+      <p style="margin-top: 1.5rem; font-size: 0.9rem; color: #666; text-align: center;">
+        Or email us directly at <a href="mailto:info@ridgevalleyvt.com" style="color:#1a5f2a; font-weight:600;">info@ridgevalleyvt.com</a>.<br>
+        We respond as quickly as possible during business hours.
+      </p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top: 0;">
+    <h2 class="section-title">Service Area</h2>
+    <p class="section-subtitle">Proudly serving the Northeast Kingdom (NEK) of Vermont — Caledonia, Essex, and Orleans counties and nearby communities.</p>
+  </section>
+
+  <footer>
+    <div class="footer-content">
+      <div>
+        <h4>Ridge & Valley Environmental LLC</h4>
+        <p>Professional pest control and wildlife management in the Northeast Kingdom of Vermont.</p>
+        <p style="margin-top: 0.6rem;"><a href="mailto:info@ridgevalleyvt.com" style="color:#a8e063;">info@ridgevalleyvt.com</a></p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="wildlife/index.html">Wildlife Management</a></li>
+          <li><a href="pests/index.html">Pest Control</a></li>
+          <li><a href="index.html#pricing">Pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Service Area</h4>
+        <p>Northeast Kingdom, Vermont</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 Ridge & Valley Environmental LLC. All rights reserved.
+    </div>
+  </footer>
+</body>
+</html>
